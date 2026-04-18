@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Primly Luxury Hair</title>
+
+<link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+<!-- NAV (UPDATED) -->
+<nav class="nav">
+  <div class="logo">Primly Luxury Hair</div>
+
+  <div class="nav-links">
+    <a href="index.html">Home</a>
+    <a href="shop.html">Shop</a>
+    <a href="about.html">About</a>
+    <a href="contact.html">Contact</a>
+  </div>
+</nav>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-content">
+    <h1>Primly Luxury Hair</h1>
+    <p>Premium wigs crafted for confidence and everyday luxury.</p>
+
+    <div class="btn-group">
+      <button class="btn btn-primary" onclick="orderNow('General Inquiry')">Order Now</button>
+      <button class="btn btn-outline" onclick="window.location.href='shop.html'">View Shop</button>
+    </div>
+  </div>
+</section>
+
+<!-- BEST SELLERS -->
+<section class="section alt">
+  <h2>Best Sellers</h2>
+
+  <div class="cards">
+
+    <div class="card">
+      <div class="img-wrap">
+        <img src="weave 10.jpg">
+        <button onclick="orderNow('26 inch Body Wave Wig')">Buy Now</button>
+      </div>
+      <div class="card-content">
+        <h3>26" Body Wave Wig</h3>
+        <p class="price">R1200</p>
+        <p>HD Lace • 180% Density</p>
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="img-wrap">
+        <img src="weave 9.jpg">
+        <button onclick="orderNow('30 inch Straight Wig')">Buy Now</button>
+      </div>
+      <div class="card-content">
+        <h3>30" Straight Wig</h3>
+        <p class="price">R1400</p>
+        <p>Silky straight • Full density</p>
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="img-wrap">
+        <img src="weave 8.jpg">
+        <button onclick="orderNow('24 inch Curly Wig')">Buy Now</button>
+      </div>
+      <div class="card-content">
+        <h3>24" Curly Wig</h3>
+        <p class="price">R1100</p>
+        <p>Defined curls • Soft texture</p>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- SHOP (ADDED BACK — MORE COMPLETE) -->
+<section class="section" id="shop">
+  <h2>Shop</h2>
+
+  <div class="cards">
+
+    <div class="card">
+      <div class="img-wrap">
+        <img src="weave 7.jpg">
+        <button onclick="orderNow('28 inch Body Wave Wig')">Buy Now</button>
+      </div>
+      <div class="card-content">
+        <h3>28" Body Wave</h3>
+        <p class="price">R1300</p>
+        <p>Natural flow • HD lace</p>
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="img-wrap">
+        <img src="weave 6.jpg">
+        <button onclick="orderNow('30 inch Deep Wave Wig')">Buy Now</button>
+      </div>
+      <div class="card-content">
+        <h3>30" Deep Wave</h3>
+        <p class="price">R1450</p>
+        <p>Deep curls • Voluminous finish</p>
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="img-wrap">
+        <img src="weave lady 1.png">
+        <button onclick="orderNow('24 inch Straight Wig')">Buy Now</button>
+      </div>
+      <div class="card-content">
+        <h3>24" Straight</h3>
+        <p class="price">R1150</p>
+        <p>Silky straight • natural look</p>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- STOCK -->
+<section class="section">
+  <h2>Wigs In Stock</h2>
+
+  <div class="gallery">
+
+    <div class="gallery-item">
+      <img src="weave 3.jpg">
+      <p>28" Body Wave • HD Lace</p>
+    </div>
+
+    <div class="gallery-item">
+      <img src="weave 4.jpg">
+      <p>30" Straight • Full Density</p>
+    </div>
+
+    <div class="gallery-item">
+      <img src="weave 5.jpg">
+      <p>24" Curly • Soft Texture</p>
+    </div>
+  </div>
+  </div>
+    <div class="button-container">
+  <button class="shop-btn" onclick="window.location.href='shop.html'">Explore Shop</button>
+</div>
+</section>
+
+<!-- CTA -->
+<section class="cta">
+  <h2>Find Your Perfect Wig</h2>
+  <button class="btn btn-primary" onclick="orderNow('General Inquiry')">Shop Now</button>
+</section>
+
+<script>
+function orderNow(product){
+  let number = "2687XXXXXXX";
+  let message = `Hi, I'm interested in the ${product}. Is it still available?`;
+  window.open(`https://wa.me/${number}?text=${encodeURIComponent(message)}`, '_blank');
+}
+</script>
+
+</body>
+</html>
